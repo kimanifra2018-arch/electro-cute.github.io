@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Electro Cute Installs</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="brand">Electro Cute Installs</h1>
+        <p class="motto">For every power full concerns</p>
+        <div class="contact-phone">
+          Contact: <a href="tel:+254743804494">+254 743 804 494</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h2>Reliable electrical services with care</h2>
+        <p>
+          Professional installations, repairs and wiring for homes and
+          buildings.
+        </p>
+        <a href="#quote" class="btn-primary">Request a Quote</a>
+      </section>
+
+      <section id="services" class="services">
+        <h3>Our Services</h3>
+        <ul>
+          <li>Electrical installation</li>
+          <li>Meter box clean ups or arrangement</li>
+          <li>House or building wiring</li>
+          <li>Electrical appliances installation and repairs</li>
+        </ul>
+      </section>
+
+      <section id="quote" class="quote">
+        <h3>Request a Quotation / Contact a Manager</h3>
+        <form id="quoteForm" aria-label="Quotation request form">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" required />
+          </div>
+          <div class="form-row">
+            <label for="service">Service required</label>
+            <select id="service" name="service">
+              <option>Electrical installation</option>
+              <option>Meter box clean ups or arrangement</option>
+              <option>House or building wiring</option>
+              <option>Electrical appliances installation and repairs</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="details">Project details / Contract details</label>
+            <textarea
+              id="details"
+              name="details"
+              rows="5"
+              placeholder="Describe your project, preferred schedule and budget"
+            ></textarea>
+          </div>
+          <div class="form-row">
+            <label for="bestTime">Preferred contact time</label>
+            <input
+              id="bestTime"
+              name="bestTime"
+              type="text"
+              placeholder="e.g. Weekdays after 5pm"
+            />
+          </div>
+          <div class="form-row form-actions">
+            <button type="submit" class="btn-primary">Send Request</button>
+            <button type="reset" class="btn-secondary">Clear</button>
+          </div>
+          <p class="note">
+            This is a static site. Submitting opens your email client to send
+            the request to our team.
+          </p>
+        </form>
+      </section>
+
+      <section id="contact" class="contact">
+        <h3>Contact Us</h3>
+        <p>Phone: <a href="tel:+254743804494">+254 743 804 494</a></p>
+        <p>
+          Email:
+          <a href="mailto:info@electro-cute.com">info@electro-cute.com</a>
+          (sample address)
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        © <span id="year"></span> Electro Cute Installs — For every power full
+        concerns
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
